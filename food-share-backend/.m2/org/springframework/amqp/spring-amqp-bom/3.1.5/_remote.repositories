@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Mar 05 10:59:00 CST 2026
+spring-amqp-bom-3.1.5.pom>aliyunmaven=
+spring-amqp-bom-3.1.5.pom>nexus-aliyun=
+spring-amqp-bom-3.1.5.pom>central=

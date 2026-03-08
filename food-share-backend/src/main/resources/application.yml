@@ -1,0 +1,26 @@
+server:
+  port: 9000
+
+spring:
+  application:
+    name: food-share
+  profiles:
+    active: dev
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 50MB
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    banner: false
+
+jwt:
+  secret: FoodShare2024SecretKeyForJWTTokenGeneration1234567890
+  expiration: 604800
+
+file:
+  upload-path: E:/code/project_text3/food-share-backend/uploads/
+  access-path: /files/

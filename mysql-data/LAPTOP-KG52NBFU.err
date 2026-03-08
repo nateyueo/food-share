@@ -1,0 +1,9 @@
+2026-03-05T11:52:56.744001Z 0 [System] [MY-013169] [Server] E:\MySQL\mysql-8.0.11-winx64\mysql-8.0.11-winx64\bin\mysqld.exe (mysqld 8.0.11) initializing of server in progress as process 31756
+2026-03-05T11:53:00.687926Z 5 [Warning] [MY-010453] [Server] root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option.
+2026-03-05T11:53:02.368799Z 0 [System] [MY-013170] [Server] E:\MySQL\mysql-8.0.11-winx64\mysql-8.0.11-winx64\bin\mysqld.exe (mysqld 8.0.11) initializing of server has completed
+2026-03-05T11:54:01.076757Z 0 [System] [MY-010116] [Server] E:\MySQL\mysql-8.0.11-winx64\mysql-8.0.11-winx64\bin\mysqld.exe (mysqld 8.0.11) starting as process 9556
+2026-03-05T11:54:02.713625Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-03-05T11:54:02.715865Z 0 [ERROR] [MY-010262] [Server] Can't start server: Bind on TCP/IP port: Unknown error
+2026-03-05T11:54:02.716933Z 0 [ERROR] [MY-010257] [Server] Do you already have another mysqld server running on port: 3307 ?
+2026-03-05T11:54:02.718009Z 0 [ERROR] [MY-010119] [Server] Aborting
+2026-03-05T11:54:04.552909Z 0 [System] [MY-010910] [Server] E:\MySQL\mysql-8.0.11-winx64\mysql-8.0.11-winx64\bin\mysqld.exe: Shutdown complete (mysqld 8.0.11)  MySQL Community Server - GPL.

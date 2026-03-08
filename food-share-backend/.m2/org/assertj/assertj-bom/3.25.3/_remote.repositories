@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Mar 05 10:58:21 CST 2026
+assertj-bom-3.25.3.pom>nexus-aliyun=
+assertj-bom-3.25.3.pom>central=
+assertj-bom-3.25.3.pom>aliyunmaven=

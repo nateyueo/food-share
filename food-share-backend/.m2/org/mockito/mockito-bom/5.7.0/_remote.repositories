@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Mar 05 10:58:58 CST 2026
+mockito-bom-5.7.0.pom>aliyunmaven=
+mockito-bom-5.7.0.pom>central=
+mockito-bom-5.7.0.pom>nexus-aliyun=

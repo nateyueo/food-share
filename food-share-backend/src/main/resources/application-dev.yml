@@ -1,0 +1,28 @@
+server:
+  port: 9000
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3307/food_share_db?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true&createDatabaseIfNotExist=true
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      database: 1
+      timeout: 3000ms
+  sql:
+    init:
+      mode: always
+      encoding: UTF-8
+      schema-locations: classpath:sql/init_food_share_db.sql
+      data-locations: classpath:sql/seed_food_share_db.sql
+
+knife4j:
+  enable: true
+
+file:
+  upload-path: E:/code/project_text3/food-share-backend/uploads/
+  access-path: /files/

@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Mar 05 10:58:58 CST 2026
+micrometer-tracing-bom-1.2.6.pom>nexus-aliyun=
+micrometer-tracing-bom-1.2.6.pom>aliyunmaven=
+micrometer-tracing-bom-1.2.6.pom>central=

@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Mar 05 10:58:25 CST 2026
+kotlinx-coroutines-bom-1.8.1.pom>aliyunmaven=
+kotlinx-coroutines-bom-1.8.1.pom>nexus-aliyun=
+kotlinx-coroutines-bom-1.8.1.pom>central=

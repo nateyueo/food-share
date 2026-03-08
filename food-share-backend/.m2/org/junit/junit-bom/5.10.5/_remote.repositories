@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Mar 05 10:58:25 CST 2026
+junit-bom-5.10.5.pom>nexus-aliyun=
+junit-bom-5.10.5.pom>aliyunmaven=
+junit-bom-5.10.5.pom>central=

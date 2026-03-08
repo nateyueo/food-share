@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Mar 05 10:58:24 CST 2026
+jetty-bom-12.0.16.pom>central=
+jetty-bom-12.0.16.pom>nexus-aliyun=
+jetty-bom-12.0.16.pom>aliyunmaven=

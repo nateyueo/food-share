@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Mar 05 10:58:45 CST 2026
+shrinkwrap-resolver-bom-3.1.4.pom>nexus-aliyun=
+shrinkwrap-resolver-bom-3.1.4.pom>aliyunmaven=
+shrinkwrap-resolver-bom-3.1.4.pom>central=

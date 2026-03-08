@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Mar 05 10:58:31 CST 2026
+spring-data-bom-2024.0.7.pom>nexus-aliyun=
+spring-data-bom-2024.0.7.pom>central=
+spring-data-bom-2024.0.7.pom>aliyunmaven=

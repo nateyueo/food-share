@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Mar 05 10:58:39 CST 2026
+slf4j-bom-2.0.16.pom>aliyunmaven=
+slf4j-bom-2.0.16.pom>nexus-aliyun=
+slf4j-bom-2.0.16.pom>central=

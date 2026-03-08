@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Mar 05 10:58:26 CST 2026
+micrometer-bom-1.13.9.pom>nexus-aliyun=
+micrometer-bom-1.13.9.pom>aliyunmaven=
+micrometer-bom-1.13.9.pom>central=

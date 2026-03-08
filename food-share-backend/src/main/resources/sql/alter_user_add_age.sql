@@ -1,0 +1,2 @@
+ALTER TABLE `user`
+  ADD COLUMN `age` int DEFAULT NULL AFTER `phone`;

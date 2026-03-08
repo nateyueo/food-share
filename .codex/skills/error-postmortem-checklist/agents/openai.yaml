@@ -1,0 +1,4 @@
+interface:
+  display_name: "错误复盘检查"
+  short_description: "每次出现错误或被指出问题时执行归因与检查流程并记录改进点"
+  default_prompt: "在修复问题或被指出错误时，执行错误复盘检查流程。"
